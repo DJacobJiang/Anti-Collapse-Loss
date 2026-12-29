@@ -17,6 +17,14 @@ Algorithm Flow
 
 ![Algorithm Flow](utilities/AntiCoalgfl.png)
 
+Proxy Coding Rate During Training
+---
+We track the coding rate of class proxies as a measure of their spread. Across all three seeds, the coding rate stays high with AntiCo and drops early in training with Proxy Anchor (PA) and PA + NIR.
+
+![Proxy coding rate over 100 epochs for seeds 0, 1 and 2 and their mean](proxy_coding_rate/proxy_coding_rate.png)
+
+[Plot the curves or run the experiment](proxy_coding_rate/)
+
 Requirements
 ---
    - For the ease of reproducibility, you are suggested to install [anaconda](https://www.anaconda.com/distribution/) before following executing the following commands. 
