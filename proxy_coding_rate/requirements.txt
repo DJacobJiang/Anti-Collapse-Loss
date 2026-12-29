@@ -1,0 +1,9 @@
+numpy==1.24.3
+Pillow==10.4.0
+scipy==1.10.1
+pretrainedmodels==0.7.4
+joblib==1.4.2
+tqdm==4.67.1
+pandas==2.0.3
+matplotlib==3.7.5
+FrEIA @ git+https://github.com/VLL-HD/FrEIA.git@a4d3a7db135460e4dd11d4fd7f24b1c97fe7c0d3
